@@ -5,7 +5,9 @@ function well(x){
   switch (count){
     case 0 : return 'Fail!'
     break;
-    case 1 || 2 : return 'Publish!' 
+     case 1 : return 'Publish!' 
+    break;
+    case 2 : return 'Publish!' 
     break;
     default : return 'I smell a series!'
     break;

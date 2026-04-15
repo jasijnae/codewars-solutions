@@ -1,0 +1,9 @@
+function countPositivesSumNegatives(x) {
+  if (!x || x.length === 0) return []; 
+  
+  let pos = x.filter((x) => x > 0 ).length
+  let neg = x.filter((x) => x < 0 && x !== null).reduce((c, a) => a + c, 0)
+  
+  return [pos, neg]
+
+}
