@@ -1,0 +1,8 @@
+function getCount(str) {
+
+  return [...str.toLowerCase()] 
+    .filter((ele) => ele === 'a' 
+            || ele === 'e' ||ele === 'i' 
+            ||ele === 'o' ||ele === 'u')
+    .length
+}
