@@ -1,0 +1,7 @@
+function createPhoneNumber(numbers){
+  let area = numbers.slice(0, 3).join('')
+  let local = numbers.slice(3, 6).join('')
+  let num = numbers.slice(6, 10).join('')
+  
+  return`(${area}) ${local}-${num}`
+}
